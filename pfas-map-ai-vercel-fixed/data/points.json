@@ -1,0 +1,92 @@
+[
+  {
+    "source": "demo",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        2.349,
+        48.864
+      ]
+    },
+    "metrics": {
+      "pfas_total_ngl": 12.4
+    },
+    "sampleDate": "2024-06-01",
+    "quality": "verified"
+  },
+  {
+    "source": "demo",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -0.1276,
+        51.5072
+      ]
+    },
+    "metrics": {
+      "pfas_total_ngl": 28.9
+    },
+    "sampleDate": "2024-05-15",
+    "quality": "verified"
+  },
+  {
+    "source": "demo",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        13.405,
+        52.52
+      ]
+    },
+    "metrics": {
+      "pfas_total_ngl": 8.1
+    },
+    "sampleDate": "2024-07-10",
+    "quality": "verified"
+  },
+  {
+    "source": "demo",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -73.935242,
+        40.73061
+      ]
+    },
+    "metrics": {
+      "pfas_total_ngl": 18.2
+    },
+    "sampleDate": "2024-06-01",
+    "quality": "verified"
+  },
+  {
+    "source": "demo",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        139.6917,
+        35.6895
+      ]
+    },
+    "metrics": {
+      "pfas_total_ngl": 61.3
+    },
+    "sampleDate": "2024-04-22",
+    "quality": "verified"
+  },
+  {
+    "source": "demo",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        151.2093,
+        -33.8688
+      ]
+    },
+    "metrics": {
+      "pfas_total_ngl": 5.6
+    },
+    "sampleDate": "2024-02-12",
+    "quality": "verified"
+  }
+]

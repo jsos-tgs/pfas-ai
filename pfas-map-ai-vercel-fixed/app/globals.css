@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+.header { height: 56px; display:flex; align-items:center; justify-content:space-between; padding: 0 16px; border-bottom: 1px solid #eee; }
+.brand { font-weight: 700; }
+.nav a { margin-left: 12px; text-decoration: none; color: #111; }
+.main { height: calc(100vh - 56px - 40px); }
+.footer { height: 40px; display:flex; align-items:center; justify-content:center; border-top: 1px solid #eee; font-size: 12px; color: #666; }
+.mapContainer { width: 100%; height: 100%; position: relative; }
+.legend { position: absolute; right: 12px; top: 12px; background: white; padding: 8px 10px; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); font-size: 12px;}
+.badge { display:inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px;}
+.legendRow { display:flex; align-items:center; margin-bottom:6px;}
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}

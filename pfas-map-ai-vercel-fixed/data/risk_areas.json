@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "riskScore": 70,
+        "name": "Paris Region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.0,
+              48.7
+            ],
+            [
+              2.7,
+              48.7
+            ],
+            [
+              2.7,
+              49.1
+            ],
+            [
+              2.0,
+              49.1
+            ],
+            [
+              2.0,
+              48.7
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
